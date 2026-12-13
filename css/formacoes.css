@@ -1,0 +1,709 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --azul-claro: #00A9D4;
+    --azul-principal: #0077B8;
+    --azul-escuro: #004B87;
+    --preto: #171717;
+    --branco: #FFFFFF;
+    --cinza: #F4F7FA;
+    --texto: #596575;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--preto);
+    background: white;
+    overflow-x: hidden;
+}
+ 
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: var(--preto);
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--azul-principal);
+}
+a {
+    text-decoration: none;
+}
+
+
+.nav-menu {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: var(--preto);
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: var(--azul-claro);
+}
+.container {
+    width: 90%;
+    max-width: 1180px;
+    margin: auto;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.header {
+    width: 100%;
+    height: 82px;
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+
+.navbar {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    width: 155px;
+    max-height: 60px;
+    object-fit: contain;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-menu a {
+    color: #333333;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: .3s;
+    padding: 8px 0;
+    position: relative;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: var(--azul-principal);
+}
+
+.nav-menu a.active::after,
+.nav-menu a:hover::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: var(--azul-claro);
+    bottom: 0;
+    left: 0;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 23px;
+    color: var(--azul-escuro);
+    cursor: pointer;
+}
+
+
+/* =========================
+   BOTÃO GERAL
+========================= */
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 23px;
+    background: var(--azul-claro);
+    color: white;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.btn-primary:hover {
+    background: white;
+    color: var(--azul-escuro);
+}
+
+
+/* =========================
+   BANNER
+========================= */
+
+.courses-banner {
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(0,55,100,.94), rgba(0,119,184,.65)),
+       url("../img/Retrato\ de\ Certificação\ em\ Grupo.png")
+        center/cover;
+    color: white;
+}
+
+.courses-banner-content {
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.courses-banner-content > span {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #70dcf5;
+}
+
+.courses-banner h1 {
+    font-size: 43px;
+    line-height: 1.2;
+    margin: 18px 0;
+    max-width: 700px;
+}
+
+.courses-banner p {
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 620px;
+    color: #eaf5fb;
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   SECÇÕES
+========================= */
+
+.section-padding {
+    padding: 70px 0;
+}
+
+.section-tag {
+    color: var(--azul-principal);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 40px;
+}
+
+.section-heading h2,
+.courses-intro h2 {
+    font-size: 30px;
+    line-height: 1.3;
+    color: var(--azul-escuro);
+    margin: 13px 0;
+}
+
+.section-heading p,
+.courses-intro p {
+    color: var(--texto);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   INTRODUÇÃO
+========================= */
+
+.courses-intro-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.courses-intro p {
+    margin-bottom: 12px;
+}
+
+.courses-intro-card {
+    padding: 35px;
+    background: var(--cinza);
+    border-radius: 12px;
+    border-left: 4px solid var(--azul-claro);
+}
+
+.courses-intro-card i {
+    font-size: 38px;
+    color: var(--azul-principal);
+    margin-bottom: 15px;
+}
+
+.courses-intro-card h3 {
+    font-size: 21px;
+    color: var(--azul-escuro);
+    margin-bottom: 12px;
+}
+
+.courses-intro-card p {
+    margin: 0;
+}
+
+
+/* =========================
+   VANTAGENS
+========================= */
+
+.courses-benefits {
+    background: var(--cinza);
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.benefit-card {
+    background: white;
+    padding: 25px 18px;
+    border-radius: 9px;
+    text-align: center;
+    border-bottom: 3px solid transparent;
+    transition: .3s;
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+    border-bottom-color: var(--azul-claro);
+    box-shadow: 0 8px 20px rgba(0,0,0,.07);
+}
+
+.benefit-card i {
+    font-size: 30px;
+    color: var(--azul-principal);
+    margin-bottom: 15px;
+}
+
+.benefit-card h3 {
+    font-size: 16px;
+    color: var(--azul-escuro);
+    margin-bottom: 10px;
+}
+
+.benefit-card p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--texto);
+}
+
+
+/* =========================
+   CATÁLOGO
+========================= */
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.course-card {
+    padding: 25px;
+    background: white;
+    border: 1px solid #e8edf2;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(0,0,0,.04);
+    display: flex;
+    flex-direction: column;
+    transition: .3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,75,135,.10);
+}
+
+.course-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e7f7fc;
+    color: var(--azul-principal);
+    border-radius: 10px;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.course-category {
+    color: var(--azul-principal);
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.course-card h3 {
+    font-size: 19px;
+    color: var(--azul-escuro);
+    margin: 10px 0;
+}
+
+.course-card > p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--texto);
+}
+
+.course-card ul {
+    list-style: none;
+    margin: 17px 0 22px;
+}
+
+.course-card ul li {
+    font-size: 12px;
+    color: var(--texto);
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.course-card ul li i {
+    color: var(--azul-claro);
+    margin-right: 7px;
+}
+
+.course-button {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 14px;
+    background: var(--azul-principal);
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.course-button:hover {
+    background: var(--azul-escuro);
+}
+
+.courses-note {
+    margin-top: 25px;
+    padding: 15px;
+    background: #eef8fc;
+    border-radius: 7px;
+    color: var(--texto);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.courses-note i {
+    color: var(--azul-principal);
+    margin-right: 7px;
+}
+
+
+/* =========================
+   ETAPAS
+========================= */
+
+.how-training-works {
+    background: var(--cinza);
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.step-card {
+    position: relative;
+    padding: 30px 22px;
+    background: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.step-card > span {
+    position: absolute;
+    top: 12px;
+    right: 17px;
+    font-size: 25px;
+    font-weight: 800;
+    color: #e1f1f7;
+}
+
+.step-card > i {
+    font-size: 32px;
+    color: var(--azul-principal);
+    margin: 20px 0;
+}
+
+.step-card h3 {
+    font-size: 17px;
+    color: var(--azul-escuro);
+    margin-bottom: 10px;
+}
+
+.step-card p {
+    color: var(--texto);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =========================
+   CHAMADA FINAL
+========================= */
+
+.courses-cta {
+    padding: 55px 0;
+    color: white;
+    background: linear-gradient(110deg, var(--azul-escuro), var(--azul-principal));
+}
+
+.courses-cta-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.courses-cta-content > div > span {
+    color: #70dcf5;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.courses-cta h2 {
+    font-size: 28px;
+    margin: 12px 0;
+}
+
+.courses-cta p {
+    max-width: 620px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #e5f4fa;
+}
+
+.courses-cta .btn-white {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    color: var(--azul-escuro);
+    padding: 14px 20px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.courses-cta .btn-white:hover {
+    background: var(--azul-claro);
+    color: white;
+}
+
+
+/* =========================
+   RODAPÉ
+========================= */
+
+.footer {
+    background: #111d2a;
+    color: white;
+    padding-top: 50px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 35px;
+}
+
+.footer-about img {
+    width: 145px;
+    max-height: 60px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.footer-about p,
+.footer-contact p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #c2ccd5;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+    font-size: 16px;
+    margin-bottom: 17px;
+}
+
+.footer-links a {
+    display: block;
+    font-size: 13px;
+    color: #c2ccd5;
+    margin-bottom: 12px;
+}
+
+.footer-links a:hover {
+    color: var(--azul-claro);
+}
+
+.footer-contact p {
+    margin-bottom: 10px;
+}
+
+.footer-contact i {
+    color: var(--azul-claro);
+    margin-right: 7px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.12);
+    text-align: center;
+    padding: 18px;
+}
+
+.footer-bottom p {
+    font-size: 12px;
+    color: #aebbc7;
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 1100px) {
+    .nav-menu {
+        gap: 12px;
+    }
+
+    .nav-menu a {
+        font-size: 11px;
+    }
+
+    .logo img {
+        width: 125px;
+    }
+}
+
+@media (max-width: 900px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 82px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        box-shadow: 0 8px 15px rgba(0,0,0,.08);
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu a {
+        width: 100%;
+        padding: 13px 0;
+        font-size: 14px;
+        border-bottom: 1px solid #eeeeee;
+    }
+
+    .nav-menu a::after {
+        display: none;
+    }
+
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .courses-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .courses-banner {
+        min-height: 390px;
+    }
+
+    .courses-banner h1 {
+        font-size: 31px;
+    }
+
+    .courses-intro-grid,
+    .courses-grid,
+    .steps-grid,
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .courses-cta-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .courses-cta h2 {
+        font-size: 24px;
+    }
+
+    .section-padding {
+        padding: 55px 0;
+    }
+
+    .section-heading h2,
+    .courses-intro h2 {
+        font-size: 25px;
+    }
+}

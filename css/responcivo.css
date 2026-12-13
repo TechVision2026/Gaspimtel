@@ -1,0 +1,1241 @@
+
+/* =====================================================
+   TECHVISION — RESPONSIVIDADE GLOBAL
+   Compatível com todas as páginas do website.
+   Desktop | Laptop | Tablet | Mobile
+===================================================== */
+
+
+/* ==============================
+   1. AJUSTES GERAIS
+============================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    min-width: 320px;
+    overflow-x: clip;
+}
+
+img,
+video,
+iframe,
+svg {
+    max-width: 100%;
+}
+
+img {
+    height: auto;
+}
+
+input,
+textarea,
+select,
+button {
+    max-width: 100%;
+    font: inherit;
+}
+
+section,
+header,
+footer,
+main,
+nav {
+    min-width: 0;
+}
+
+.container,
+.header-content,
+.footer-content,
+.footer-grid,
+.marketing-footer {
+    width: min(100% - 48px, 1180px);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+section,
+article,
+aside,
+div {
+    min-width: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+a,
+span {
+    overflow-wrap: break-word;
+}
+
+
+/* ==============================
+   2. ECRÃS GRANDES
+   1200px ou mais
+============================== */
+
+@media (min-width: 1200px) {
+
+    .container {
+        max-width: 1180px;
+    }
+
+    .hero,
+    .about,
+    .marketing-hero,
+    .marketing-intro,
+    .marketing-method {
+        gap: 55px;
+    }
+
+}
+
+
+/* ==============================
+   3. PORTÁTEIS
+   Até 1199px
+============================== */
+
+@media (max-width: 1199px) {
+
+    .container {
+        width: calc(100% - 50px);
+    }
+
+    .navbar {
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    .nav-menu,
+    .nav-links,
+    .main-nav {
+        gap: 14px;
+    }
+
+    .nav-menu a,
+    .nav-links a,
+    .main-nav a {
+        font-size: 12px;
+    }
+
+    .logo img {
+        max-width: 140px;
+    }
+
+    .areas-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .marketing-footer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .intro-grid,
+    .intro-layout,
+    .courses-intro-grid {
+        gap: 35px;
+    }
+
+    .footer-grid,
+    .footer-content {
+        gap: 30px;
+    }
+
+}
+
+
+/* ==============================
+   4. TABLETS
+   Até 991px
+============================== */
+
+@media (max-width: 991px) {
+
+    /* Cabeçalhos */
+
+    .header,
+    .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 999;
+    }
+
+    .navbar,
+    .header-content {
+        min-height: 72px;
+    }
+
+    .menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 1001;
+    }
+
+    /* Navegação */
+
+    .nav-menu,
+    .nav-links,
+    .main-nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 15px 25px;
+        background: #ffffff;
+        box-shadow: 0 12px 20px rgba(0,0,0,.09);
+        z-index: 1000;
+    }
+
+    .nav-menu.active,
+    .nav-links.active,
+    .main-nav.active,
+    .main-nav.show {
+        display: flex;
+    }
+
+    .nav-menu li,
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-menu a,
+    .nav-links a,
+    .main-nav a {
+        display: block;
+        width: 100%;
+        padding: 13px 5px;
+        font-size: 14px;
+        white-space: normal;
+        border-bottom: 1px solid #edf1f4;
+    }
+
+    .nav-menu a::after {
+        display: none;
+    }
+
+    .nav-button,
+    .btn-contacto {
+        margin-top: 10px;
+    }
+
+    /* Início */
+
+    .hero,
+    .about {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-content,
+    .hero-image,
+    .about-image,
+    .about-content {
+        width: 100%;
+    }
+
+    .hero-image img,
+    .about-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .areas-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Introduções */
+
+    .intro,
+    .advantages-content,
+    .intro-grid,
+    .intro-layout,
+    .courses-intro-grid,
+    .marketing-intro,
+    .marketing-method {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px;
+    }
+
+    /* Sobre nós */
+
+    .about-intro {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .about-intro-image,
+    .about-intro-content {
+        width: 100%;
+    }
+
+    .mission-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .leader-card {
+        grid-template-columns: 1fr 1.2fr;
+        gap: 25px;
+    }
+
+    .leader-image img {
+        height: 380px;
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Serviços e formações */
+
+    .services-grid,
+    .service-grid,
+    .marketing-service-grid,
+    .courses-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .benefits-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .steps-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Projectos */
+
+    .project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Contactos */
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .form-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Chamadas para ação */
+
+    .cta-content,
+    .cta-layout,
+    .about-cta,
+    .contact-cta,
+    .courses-cta-content {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .marketing-hero {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    /* Rodapés */
+
+    .footer-grid,
+    .footer-content {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* ==============================
+   5. TABLETS PEQUENOS
+   Até 768px
+============================== */
+
+@media (max-width: 768px) {
+
+    .container,
+    .header-content,
+    .footer-content,
+    .footer-grid,
+    .marketing-footer {
+        width: calc(100% - 40px);
+    }
+
+    /* Espaçamentos */
+
+    .section,
+    .areas,
+    .about,
+    .about-intro,
+    .mission-vision,
+    .values,
+    .leadership,
+    .team,
+    .marketing-intro,
+    .marketing-services,
+    .marketing-method {
+        padding: 65px 5%;
+    }
+
+    .section-padding,
+    .section-space {
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+
+    /* Layouts em coluna */
+
+    .intro,
+    .advantages-content,
+    .intro-grid,
+    .intro-layout,
+    .courses-intro-grid,
+    .marketing-hero,
+    .marketing-intro,
+    .marketing-method,
+    .process-grid,
+    .leader-card {
+        grid-template-columns: 1fr;
+    }
+
+    .marketing-hero {
+        padding: 65px 5%;
+    }
+
+    .marketing-hero-visual {
+        min-height: 350px;
+    }
+
+    .intro-copy {
+        padding-top: 0;
+    }
+
+    /* Imagens */
+
+    .intro-image img,
+    .advantages-image img {
+        width: 100%;
+        height: auto;
+        max-height: 400px;
+        object-fit: cover;
+    }
+
+    .leader-image img {
+        width: 100%;
+        height: auto;
+        max-height: 450px;
+        object-fit: cover;
+    }
+
+    /* Títulos */
+
+    .hero h1,
+    .hero-content h1,
+    .courses-banner h1,
+    .about-banner h1 {
+        font-size: clamp(30px, 5vw, 42px);
+        line-height: 1.2;
+    }
+
+    .marketing-hero h1,
+    .events-hero h1 {
+        font-size: clamp(34px, 6vw, 52px);
+    }
+
+    /* Cabeçalhos de secção */
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-heading h2,
+    .section-title h2 {
+        font-size: clamp(25px, 4vw, 32px);
+    }
+
+    /* Eventos */
+
+    .section-heading {
+        display: block;
+    }
+
+    .section-heading > p {
+        margin-top: 15px;
+    }
+
+    .events-hero {
+        min-height: 500px;
+    }
+
+    .events-hero-content {
+        padding-top: 60px;
+        padding-bottom: 75px;
+    }
+
+    /* Marketing */
+
+    .orbit-one {
+        width: 310px;
+        height: 310px;
+    }
+
+    .orbit-two {
+        width: 250px;
+        height: 250px;
+    }
+
+    /* Botões */
+
+    .hero-actions,
+    .marketing-actions,
+    .about-cta-buttons {
+        flex-wrap: wrap;
+    }
+
+    /* Rodapé */
+
+    .footer-grid,
+    .footer-content,
+    .marketing-footer {
+        gap: 30px;
+    }
+
+}
+
+
+/* ==============================
+   6. TELEMÓVEIS
+   Até 600px
+============================== */
+
+@media (max-width: 600px) {
+
+    /* Configuração geral */
+
+    .container,
+    .header-content,
+    .footer-content,
+    .footer-grid,
+    .marketing-footer {
+        width: calc(100% - 32px);
+    }
+
+    body {
+        font-size: 14px;
+    }
+
+    /* Cabeçalho */
+
+    .header,
+    .site-header {
+        width: 100%;
+    }
+
+    .navbar {
+        min-height: 68px;
+        padding: 12px 18px;
+    }
+
+    .header-content {
+        min-height: 68px;
+    }
+
+    .logo img,
+    .brand img {
+        max-width: 125px;
+        max-height: 48px;
+        object-fit: contain;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .menu-toggle {
+        font-size: 25px;
+    }
+
+    /* Banners */
+
+    .hero,
+    .contact-hero,
+    .about-banner,
+    .courses-banner,
+    .marketing-hero,
+    .events-hero {
+        min-height: auto;
+        padding: 65px 6%;
+    }
+
+    .events-hero {
+        min-height: 490px;
+    }
+
+    .courses-banner-content {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    /* Textos principais */
+
+    .hero h1,
+    .hero-content h1,
+    .contact-hero h1,
+    .about-banner h1,
+    .courses-banner h1,
+    .marketing-hero h1,
+    .events-hero h1,
+    .slide-content h1,
+    .slide-content h2 {
+        font-size: clamp(29px, 8vw, 38px);
+        line-height: 1.2;
+        letter-spacing: -0.7px;
+    }
+
+    .hero p,
+    .hero-content p,
+    .contact-hero p,
+    .about-banner p,
+    .courses-banner p,
+    .marketing-hero-content > p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    /* Secções */
+
+    .section,
+    .areas,
+    .about,
+    .about-intro,
+    .mission-vision,
+    .values,
+    .leadership,
+    .team,
+    .contact-section,
+    .marketing-intro,
+    .marketing-services,
+    .marketing-method,
+    .philosophy {
+        padding: 55px 6%;
+    }
+
+    .section-padding,
+    .section-space {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+
+    .section-heading h2,
+    .section-title h2,
+    .about-intro-content h2,
+    .philosophy h2,
+    .intro-text h2,
+    .advantages-text h2,
+    .courses-intro h2,
+    .marketing-section-heading h2,
+    .method-content h2 {
+        font-size: 26px;
+        line-height: 1.3;
+    }
+
+    .section-heading p,
+    .section-title p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    /* Todas as grelhas */
+
+    .areas-container,
+    .services-grid,
+    .service-grid,
+    .marketing-service-grid,
+    .process-grid,
+    .mission-grid,
+    .values-grid,
+    .team-grid,
+    .courses-grid,
+    .benefits-grid,
+    .steps-grid,
+    .project-grid,
+    .footer-grid,
+    .footer-content,
+    .marketing-footer {
+        grid-template-columns: 1fr;
+    }
+
+    /* Cartões */
+
+    .area-card,
+    .service-card,
+    .event-card,
+    .marketing-service-card,
+    .course-card,
+    .mission-card,
+    .value-card,
+    .team-card,
+    .benefit-card,
+    .step-card,
+    .process-card {
+        width: 100%;
+        min-height: auto;
+        padding: 25px 20px;
+    }
+
+    .leader-card {
+        grid-template-columns: 1fr;
+        padding: 18px;
+        gap: 25px;
+    }
+
+    .leader-info h3 {
+        font-size: 24px;
+    }
+
+    .specialties {
+        grid-template-columns: 1fr;
+    }
+
+    /* Imagens */
+
+    .hero-image img,
+    .about-image img,
+    .about-intro-image img,
+    .intro-image img,
+    .advantages-image img,
+    .leader-image img {
+        width: 100%;
+        height: auto;
+        max-height: 350px;
+        object-fit: cover;
+    }
+
+    .image-label {
+        bottom: 10px;
+        left: 10px;
+        padding: 12px;
+        max-width: 85%;
+    }
+
+    /* Formulários */
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+        padding: 28px 20px;
+    }
+
+    .contact-info h3,
+    .contact-form h3 {
+        font-size: 21px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        width: 100%;
+        min-width: 0;
+        font-size: 16px;
+    }
+
+    .submit-btn,
+    .whatsapp-btn {
+        width: 100%;
+    }
+
+    /* Botões */
+
+    .hero-actions,
+    .marketing-actions,
+    .about-cta-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    .hero-actions a,
+    .marketing-actions a,
+    .about-cta-buttons a {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .btn-primary,
+    .btn-secondary,
+    .btn-white,
+    .btn-outline,
+    .btn-contacto,
+    .btn-gold,
+    .hero-btn,
+    .banner-button,
+    .cta-link,
+    .cta-button,
+    .course-button {
+        max-width: 100%;
+        white-space: normal;
+        text-align: center;
+    }
+
+    /* Chamadas finais */
+
+    .cta,
+    .about-cta,
+    .contact-cta,
+    .courses-cta,
+    .events-cta,
+    .projects-cta,
+    .marketing-cta {
+        padding: 55px 6%;
+    }
+
+    .cta-content,
+    .cta-layout,
+    .about-cta,
+    .contact-cta,
+    .courses-cta-content {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+    }
+
+    .cta h2,
+    .about-cta h2,
+    .contact-cta h2,
+    .courses-cta h2 {
+        font-size: 25px;
+    }
+
+    /* Projectos e carrossel */
+
+    .carousel {
+        height: 500px;
+        min-height: 0;
+    }
+
+    .slide-content {
+        padding: 25px 20px 75px;
+    }
+
+    .slide-content p {
+        max-width: 100%;
+        font-size: 14px;
+    }
+
+    .carousel-control {
+        width: 35px;
+        height: 35px;
+        top: auto;
+        bottom: 15px;
+        transform: none;
+    }
+
+    .carousel-control.prev {
+        left: 15px;
+    }
+
+    .carousel-control.next {
+        right: 15px;
+    }
+
+    .carousel-counter {
+        display: none;
+    }
+
+    .project-visual {
+        min-height: 170px;
+    }
+
+    .project-info {
+        padding: 22px 20px;
+    }
+
+    /* Marketing */
+
+    .marketing-hero-visual {
+        min-height: 310px;
+        overflow: hidden;
+    }
+
+    .visual-main-card {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .orbit-one {
+        width: 260px;
+        height: 260px;
+    }
+
+    .orbit-two {
+        width: 210px;
+        height: 210px;
+    }
+
+    .floating-badge {
+        padding: 9px 12px;
+        font-size: 10px;
+    }
+
+    .badge-top {
+        top: 0;
+        right: 0;
+    }
+
+    .badge-bottom {
+        bottom: 0;
+        left: 0;
+    }
+
+    /* Rodapé */
+
+    .footer,
+    footer {
+        padding: 45px 6% 20px;
+    }
+
+    .footer-grid,
+    .footer-content,
+    .marketing-footer {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-about p,
+    .footer-contact p,
+    .footer-content p {
+        font-size: 13px;
+    }
+
+    .copyright,
+    .footer-bottom {
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+}
+
+
+/* ==============================
+   7. TELEMÓVEIS PEQUENOS
+   Até 420px
+============================== */
+
+@media (max-width: 420px) {
+
+    .container,
+    .header-content,
+    .footer-content,
+    .footer-grid,
+    .marketing-footer {
+        width: calc(100% - 28px);
+    }
+
+    .navbar {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .logo img,
+    .brand img {
+        max-width: 115px;
+    }
+
+    .hero,
+    .about-banner,
+    .contact-hero,
+    .courses-banner,
+    .marketing-hero {
+        padding: 48px 5%;
+    }
+
+    .hero h1,
+    .hero-content h1,
+    .contact-hero h1,
+    .about-banner h1,
+    .courses-banner h1,
+    .marketing-hero h1,
+    .events-hero h1 {
+        font-size: 29px;
+    }
+
+    .section-heading h2,
+    .section-title h2 {
+        font-size: 24px;
+    }
+
+    .section,
+    .areas,
+    .about,
+    .about-intro,
+    .mission-vision,
+    .values,
+    .leadership,
+    .team,
+    .contact-section {
+        padding: 45px 5%;
+    }
+
+    .area-card,
+    .service-card,
+    .event-card,
+    .course-card,
+    .mission-card,
+    .contact-form,
+    .contact-info {
+        padding: 22px 17px;
+    }
+
+    .carousel {
+        height: 470px;
+    }
+
+    .events-hero {
+        min-height: 460px;
+    }
+
+    .marketing-hero-visual {
+        min-height: 285px;
+    }
+
+    .orbit-one {
+        width: 230px;
+        height: 230px;
+    }
+
+    .orbit-two {
+        width: 185px;
+        height: 185px;
+    }
+
+    .floating-badge {
+        font-size: 9px;
+        padding: 8px 10px;
+    }
+
+}
+
+
+/* ==============================
+   8. ECRÃS MUITO PEQUENOS
+   320px a 360px
+============================== */
+
+@media (max-width: 360px) {
+
+    body {
+        min-width: 320px;
+    }
+
+    .container,
+    .header-content,
+    .footer-content {
+        width: calc(100% - 24px);
+    }
+
+    .logo img,
+    .brand img {
+        max-width: 105px;
+    }
+
+    .hero h1,
+    .hero-content h1,
+    .about-banner h1,
+    .contact-hero h1,
+    .courses-banner h1,
+    .marketing-hero h1 {
+        font-size: 27px;
+    }
+
+    .section-heading h2,
+    .section-title h2 {
+        font-size: 22px;
+    }
+
+    .menu-toggle {
+        font-size: 22px;
+    }
+
+    .carousel {
+        height: 440px;
+    }
+
+    .visual-main-card {
+        width: 95%;
+        padding: 12px;
+    }
+
+    .floating-badge {
+        font-size: 8px;
+        padding: 7px;
+    }
+
+    .footer {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+}
+
+
+/* ==============================
+   9. MELHORIAS DE ACESSIBILIDADE
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
+
+
+/* ==============================
+   10. ECRÃS TOUCH
+============================== */
+
+@media (hover: none) {
+
+    .area-card:hover,
+    .service-card:hover,
+    .event-card:hover,
+    .course-card:hover,
+    .project-card:hover,
+    .team-card:hover,
+    .value-card:hover {
+        transform: none;
+    }
+
+}
+
+
+
+/* =====================================
+   CORRECÇÃO DA IMAGEM PRINCIPAL
+   Não cortar o rosto do empresário
+===================================== */
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    object-position: center top !important;
+    border-radius: 12px;
+}
+
+/* Telemóveis */
+@media (max-width: 600px) {
+    .hero-image {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: auto !important;
+        max-height: none !important;
+        object-fit: contain !important;
+        object-position: center top !important;
+    }
+}
+
+
+/* =====================================
+   FOTOGRAFIAS DE PERFIL
+   Mostrar a imagem sem cortar o rosto
+===================================== */
+
+.leader-image {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
+.leader-image img {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    object-position: center top !important;
+}
+
+/* Telemóveis e tablets */
+
+@media (max-width: 900px) {
+    .leader-image img {
+        width: 100%;
+        height: auto !important;
+        max-height: none !important;
+        object-fit: contain !important;
+    }
+}

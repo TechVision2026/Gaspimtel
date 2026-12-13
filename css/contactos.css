@@ -1,0 +1,1031 @@
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --azul-claro: #00A9D4;
+    --azul-principal: #0077B8;
+    --azul-escuro: #004B87;
+    --preto: #171717;
+    --branco: #FFFFFF;
+    --cinza: #F4F7FA;
+    --texto: #596575;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color:var(--azul-claro);
+    background:var(--cinza);
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* CABEÇALHO */
+
+.header {
+    width: 100%;
+    background: #fff;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+    position: relative;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1250px;
+    margin: auto;
+    padding: 20px 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #123c68;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--azul-principal);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #34445a;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--azul-escuro);
+}
+
+.nav-button {
+    background: var(--azul-principal);
+    color: #fff;
+    padding: 13px 22px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background: var(--azul-claro);
+}
+
+
+/* BANNER */
+
+.contact-hero {
+    min-height: 390px;
+    background:
+        linear-gradient(90deg,
+        rgba(1, 49, 104, 0.94),
+        rgba(0, 0, 0, 0.65)),
+        url("../img/Celebração\ de\ Certificados\ junto\ à\ Fachada.png");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+}
+
+.hero-content {
+    max-width: 700px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content span {
+    color: var(--azul-claro);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.hero-content h1 {
+    color: white;
+    font-size: 49px;
+    margin: 18px 0;
+}
+
+.hero-content h1 strong {
+    color: var(--azul-claro);
+}
+
+.hero-content p {
+    color: #e0e8f0;
+    line-height: 1.8;
+    font-size: 16px;
+    max-width: 600px;
+}
+
+.hero-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 28px;
+
+    padding: 15px 25px;
+    background: var(--azul-principal);
+    color: #f5f5f6;
+
+    font-weight: 700;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: white;
+    color: #0077B8;
+    transform: translateY(-3px);
+}
+
+
+/* SECÇÃO DE CONTACTOS */
+
+.contact-section {
+    padding: 90px 7%;
+    background: #f7f9fc;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading span {
+    color: var(--azul-claro);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    color: #123c68;
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: #748195;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* CONTAINER */
+
+.contact-container {
+    max-width: 1150px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 35px;
+
+    align-items: stretch;
+}
+
+
+/* INFORMAÇÕES */
+
+.contact-info {
+    background: var(--azul-principal);
+    color: white;
+
+    padding: 45px 35px;
+    border-radius: 8px;
+}
+
+.contact-info h3 {
+    font-size: 24px;
+    margin-bottom: 17px;
+}
+
+.info-description {
+    color: #d2dce8;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 27px;
+}
+
+.info-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+
+    background: rgba(255,255,255,0.12);
+    color: var(--branco);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 6px;
+    font-size: 19px;
+}
+
+.info-item h4 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.info-item p {
+    color: #d2dce8;
+    font-size: 13px;
+}
+
+.whatsapp-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    background: var(--branco);
+    color: #123c68;
+
+    padding: 16px;
+    border-radius: 5px;
+
+    margin-top: 35px;
+
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+
+/* FORMULÁRIO */
+
+.contact-form {
+    background: white;
+    padding: 45px;
+    border-radius: 8px;
+
+    box-shadow: 0 5px 30px rgba(0,0,0,0.05);
+}
+
+.contact-form h3 {
+    color: #123c68;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.contact-form > p {
+    color: #7b8798;
+    font-size: 14px;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #34445a;
+    margin-bottom: 10px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+
+    border: 1px solid #e0e5ec;
+    border-radius: 5px;
+
+    background: #fafbfd;
+    color: #263449;
+
+    font-size: 13px;
+    font-family: inherit;
+
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--azul-escuro);
+    background: white;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+
+    border: none;
+    border-radius: 5px;
+
+    background:var(--azul-principal);
+    color: white;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background:var(--cinza);
+    color: #123c68;
+}
+
+
+/* CHAMADA FINAL */
+
+.contact-cta {
+    background: #eaf0f7;
+    padding: 65px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.contact-cta span {
+    color:var(--azul-claro);
+    font-weight: 800;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.contact-cta h2 {
+    color: #123c68;
+    font-size: 27px;
+    margin: 13px 0;
+}
+
+.contact-cta p {
+    color: #718096;
+    font-size: 14px;
+}
+
+.contact-cta > a {
+    background: #123c68;
+    color: white;
+
+    padding: 17px 25px;
+    border-radius: 5px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.contact-cta > a:hover {
+    background: var(--cinza);
+    color: #123c68;
+}
+
+
+/* RODAPÉ */
+
+footer {
+    background:var(--azul-escuro);
+    color: white;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: auto;
+
+    padding: 60px 25px;
+
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 50px;
+}
+
+.footer-content h2 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.footer-content h3 {
+    font-size: 17px;
+    margin-bottom: 20px;
+    color:var(--azul-principal);
+}
+
+.footer-content p {
+    color: #c2cede;
+    font-size: 13px;
+    line-height: 2.2;
+}
+
+.footer-content a {
+    display: block;
+    color: #c2cede;
+    font-size: 13px;
+    margin-bottom: 13px;
+    transition: 0.3s;
+}
+
+.footer-content a:hover {
+    color: var(--azul-claro);
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding: 22px;
+    text-align: center;
+    color: #aebdce;
+    font-size: 12px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-cta {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 18px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .contact-hero {
+        min-height: 350px;
+        padding: 45px 7%;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .contact-section {
+        padding: 65px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .contact-info {
+        padding: 35px 25px;
+    }
+
+    .contact-form {
+        padding: 28px 20px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .contact-cta h2 {
+        font-size: 23px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+}
+
+
+/* =====================================
+   MENU MOBILE — CONTACTOS
+===================================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: nowrap;
+        min-height: 75px;
+    }
+
+    .menu-toggle {
+        display: block !important;
+        background: transparent;
+        border: none;
+        font-size: 28px;
+        color: #0077B8;
+        cursor: pointer;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #fff;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 25px;
+        box-shadow: 0 10px 20px rgba(0,0,0,.08);
+        z-index: 1000;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        width: 100%;
+        padding: 14px 5px;
+        font-size: 14px;
+        border-bottom: 1px solid #edf1f4;
+    }
+
+    .nav-button {
+        display: none;
+    }
+}
+
+
+/* =====================================
+   BANNER CONTACTOS — MOBILE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .contact-hero {
+        display: flex !important;
+        width: 100%;
+        min-height: 380px !important;
+        padding: 55px 7% !important;
+        align-items: center;
+        background-size: cover !important;
+        background-position: center center !important;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(30px, 7vw, 40px);
+        line-height: 1.2;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .contact-hero {
+        min-height: 400px !important;
+        padding: 45px 6% !important;
+    }
+
+}
+
+
+/* ==========================================
+   GASPIMTEL — MENU LATERAL RESPONSIVO
+========================================== */
+
+@media (max-width: 900px) {
+
+    /* Cabeçalho */
+    .navbar {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        min-height: 80px;
+        padding: 15px 25px;
+        background: #fff;
+        z-index: 1001;
+    }
+
+    /* Botão abrir menu */
+    .menu-toggle {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        width: 45px;
+        height: 45px;
+        background: transparent;
+        border: none;
+        color: #0077b8;
+        font-size: 27px;
+        cursor: pointer;
+        z-index: 1003;
+    }
+
+    /* Fundo escuro */
+    .menu-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 20, 40, 0.55);
+        opacity: 0;
+        visibility: hidden;
+        transition: .35s ease;
+        z-index: 1000;
+    }
+
+    .menu-overlay.active {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    /* Menu lateral */
+    .nav-links {
+        position: fixed !important;
+        top: 0;
+        right: -320px;
+        width: 300px;
+        max-width: 85%;
+        height: 100vh;
+        height: 100dvh;
+        padding: 100px 25px 30px !important;
+        margin: 0;
+        display: flex !important;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0 !important;
+        list-style: none;
+        background: #fff;
+        box-shadow: -10px 0 30px rgba(0,0,0,.12);
+        overflow-y: auto;
+        transition: right .35s ease;
+        z-index: 1002;
+    }
+
+    /* Menu aberto */
+    .nav-links.active {
+        right: 0;
+    }
+
+    /* Links */
+    .nav-links li {
+        width: 100%;
+        margin: 0;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 17px 10px !important;
+        color: #153b60;
+        font-size: 15px;
+        font-weight: 600;
+        text-decoration: none;
+        border-bottom: 1px solid #edf1f5;
+        transition: .25s ease;
+    }
+
+    .nav-links a:hover {
+        color: #0088cc;
+        padding-left: 18px !important;
+    }
+
+    /* Botão desktop escondido */
+    .nav-button {
+        display: none !important;
+    }
+
+    /* Impedir scroll quando menu aberto */
+    body.menu-open {
+        overflow: hidden;
+    }
+}
+
+/* Telemóveis pequenos */
+@media (max-width: 480px) {
+
+    .navbar {
+        padding: 12px 18px;
+    }
+
+    .nav-links {
+        width: 280px;
+        max-width: 85%;
+    }
+
+}
+
+/* =====================================
+   MENU LATERAL MOBILE - GASPIMTEL
+===================================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        position: relative;
+        z-index: 9999;
+    }
+
+    .menu-toggle {
+        display: flex !important;
+        position: relative;
+        z-index: 10002;
+        cursor: pointer;
+    }
+
+    .nav-links {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+
+        position: fixed !important;
+        top: 0 !important;
+        right: 0 !important;
+
+        width: 300px !important;
+        max-width: 85vw !important;
+        height: 100vh !important;
+        height: 100dvh !important;
+
+        padding: 100px 25px 30px !important;
+        margin: 0 !important;
+
+        background: #ffffff !important;
+        box-shadow: -5px 0 25px rgba(0,0,0,.15);
+
+        overflow-y: auto;
+        z-index: 10001;
+
+        transform: translateX(100%);
+        visibility: hidden;
+        transition: transform .35s ease, visibility .35s ease;
+    }
+
+    .nav-links.active {
+        transform: translateX(0) !important;
+        visibility: visible !important;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 16px 10px !important;
+        color: #153b60 !important;
+        border-bottom: 1px solid #eee;
+    }
+
+    .menu-overlay {
+        position: fixed !important;
+        inset: 0 !important;
+        background: rgba(0,0,0,.5);
+        z-index: 10000;
+
+        opacity: 0;
+        visibility: hidden;
+        transition: .3s ease;
+    }
+
+    .menu-overlay.active {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    body.menu-open {
+        overflow: hidden !important;
+    }
+
+    .nav-button {
+        display: none !important;
+    }
+}
+
+
+/* =====================================
+   MENU RESPONSIVO GASPIMTEL
+===================================== */
+
+/* Desktop */
+.menu-toggle {
+    display: none;
+}
+
+.menu-overlay {
+    display: none;
+}
+
+@media (max-width: 900px) {
+
+    .header {
+        position: relative;
+        z-index: 1000;
+    }
+
+    .navbar {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: nowrap;
+        min-height: 75px;
+        padding: 15px 20px;
+        z-index: 1001;
+    }
+
+    /* Botão do menu */
+    .menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 45px;
+        height: 45px;
+        background: transparent;
+        border: none;
+        color: #0077B8;
+        font-size: 27px;
+        cursor: pointer;
+        position: relative;
+        z-index: 1004;
+    }
+
+    /* Menu lateral */
+    .nav-links {
+        position: fixed !important;
+        top: 0 !important;
+        right: 0 !important;
+
+        width: 300px !important;
+        max-width: 85vw !important;
+        height: 100vh !important;
+        height: 100dvh !important;
+
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+
+        padding: 100px 25px 30px !important;
+        margin: 0 !important;
+        gap: 0 !important;
+
+        background: #fff;
+        box-shadow: -5px 0 25px rgba(0,0,0,.15);
+
+        overflow-y: auto;
+        list-style: none;
+
+        transform: translateX(100%);
+        visibility: hidden;
+
+        transition: transform .35s ease, visibility .35s ease;
+
+        z-index: 1003;
+    }
+
+    /* Menu aberto */
+    .nav-links.active {
+        transform: translateX(0) !important;
+        visibility: visible !important;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        width: 100%;
+        padding: 16px 10px !important;
+        color: #153b60 !important;
+        font-size: 15px;
+        border-bottom: 1px solid #eee;
+    }
+
+    /* Fundo escuro */
+    .menu-overlay {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,.55);
+
+        opacity: 0;
+        visibility: hidden;
+
+        transition: .3s ease;
+        z-index: 1002;
+    }
+
+    .menu-overlay.active {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    /* Esconder botão de contacto */
+    .nav-button {
+        display: none !important;
+    }
+
+    /* Bloquear scroll */
+    body.menu-open {
+        overflow: hidden !important;
+    }
+}
